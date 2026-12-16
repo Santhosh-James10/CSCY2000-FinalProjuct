@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A student website about children's healthcare, family resources, and community support.">
+
+    <title>Primary Children's Hospital | Contact</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon.png">
+
+    <!-- Google Fonts: Poppins, Open Sans, Nunito -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/styles.css">
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="header-container">
+
+            <h1 class="logo">
+                Primary Children's
+            </h1>
+
+
+            <!-- Hamburger Menu Button (mobile and tablet) -->
+            <button class="menu-button" onclick="toggleMenu()">
+                &#9776;
+            </button>
+
+
+            <nav id="navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="resources.html">
+                            Family Resources
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="stories.html">
+                            Stories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html"
+                           class="active">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <section class="page-title">
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <p>
+                Complete the form below to request
+                more information.
+            </p>
+
+        </section>
+
+
+        <section class="content">
+
+
+            <img
+                src="images/contact.png"
+                alt="Hospital information desk">
+
+
+            <!-- FORM -->
+
+            <form>
+
+
+                <!-- ===========================
+                     FIELDSET 1
+                     Five form fields
+                ============================ -->
+
+                <fieldset>
+
+                    <legend>
+                        Personal Information
+                    </legend>
+
+
+                    <!-- Field 1 -->
+
+                    <label for="first-name">
+                        First Name:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="first-name"
+                        name="first-name"
+                        required>
+
+
+                    <!-- Field 2 -->
+
+                    <label for="last-name">
+                        Last Name:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="last-name"
+                        name="last-name"
+                        required>
+
+
+                    <!-- Field 3 -->
+
+                    <label for="email">
+                        Email:
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required>
+
+
+                    <!-- Field 4 -->
+
+                    <label for="phone">
+                        Phone:
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone">
+
+
+                    <!-- Field 5 -->
+
+                    <label for="city">
+                        City:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="city"
+                        name="city">
+
+
+                </fieldset>
+
+
+                <!-- ===========================
+                     FIELDSET 2
+                     Five form fields
+                ============================ -->
+
+                <fieldset>
+
+                    <legend>
+                        Additional Information
+                    </legend>
+
+
+                    <!-- Field 6 -->
+
+                    <label for="reason">
+                        Reason for Contact:
+                    </label>
+
+                    <select
+                        id="reason"
+                        name="reason">
+
+                        <option value="information">
+                            General Information
+                        </option>
+
+                        <option value="volunteer">
+                            Volunteer
+                        </option>
+
+                        <option value="donation">
+                            Donation
+                        </option>
+
+                        <option value="resources">
+                            Family Resources
+                        </option>
+
+                    </select>
+
+
+                    <!-- Field 7 -->
+
+                    <label for="date">
+                        Preferred Contact Date:
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date">
+
+
+                    <!-- Field 8 -->
+
+                    <label for="contact-method">
+                        Preferred Contact Method:
+                    </label>
+
+                    <select
+                        id="contact-method"
+                        name="contact-method">
+
+                        <option value="email">
+                            Email
+                        </option>
+
+                        <option value="phone">
+                            Phone
+                        </option>
+
+                    </select>
+
+
+                    <!-- Field 9 -->
+
+                    <label for="message">
+                        Message:
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"></textarea>
+
+
+                    <!-- Field 10 -->
+
+                    <div class="checkbox">
+
+                        <input
+                            type="checkbox"
+                            id="updates"
+                            name="updates">
+
+                        <label for="updates">
+                            Receive Updates
+                        </label>
+
+                    </div>
+
+
+                </fieldset>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <input
+                    type="submit"
+                    value="Submit"
+                    class="button">
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Primary Children's Hospital Student Project
+        </p>
+
+        <p>
+            This website was created for educational purposes.
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/">
+            <img src="images/facebook-logo.png" alt="Facebook logo">
+            </a>
+
+            <a href="https://www.instagram.com/">
+            <img src="images/instagram-logo.png" alt="Instagram logo">
+            </a>
+
+            <a href="https://www.youtube.com/">
+           <img src="images/youtube-logo.png" alt="Youtube logo">
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

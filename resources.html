@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A student website about children's healthcare, family resources, and community support.">
+
+    <title>Primary Children's Hospital | Family Resources</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon.png">
+
+    <!-- Google Fonts: Poppins, Open Sans, Nunito -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/styles.css">
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="header-container">
+
+            <h1 class="logo">
+                Primary Children's
+            </h1>
+
+
+            <!-- Hamburger Menu Button (mobile and tablet) -->
+            <button class="menu-button" onclick="toggleMenu()">
+                &#9776;
+            </button>
+
+
+            <nav id="navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="resources.html"
+                           class="active">
+                            Family Resources
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="stories.html">
+                            Stories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <section class="page-title">
+
+            <h2>
+                Family Resources
+            </h2>
+
+            <p>
+                Helpful information for families and caregivers.
+            </p>
+
+        </section>
+
+
+        <section class="content">
+
+            <img
+                src="images/resources.png"
+                alt="Family resource area">
+
+
+            <h2>
+                Preparing for a Visit
+            </h2>
+
+
+            <div class="cards">
+
+
+                <article class="card">
+
+                    <h3>
+                        What to Bring
+                    </h3>
+
+                    <p>
+                        Bring identification, insurance information,
+                        a medication list, and anything your child
+                        may need during the visit.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Comfort Items
+                    </h3>
+
+                    <p>
+                        A favorite toy, blanket, book, or quiet
+                        activity may make waiting easier.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Questions
+                    </h3>
+
+                    <p>
+                        Write down questions before the visit
+                        so important concerns are not forgotten.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- ==========================
+                 SHOW/HIDE REQUIREMENT
+            =========================== -->
+
+            <h2>
+                Additional Family Support
+            </h2>
+
+
+            <button
+                class="button"
+                onclick="showInformation()">
+
+                Show / Hide Information
+
+            </button>
+
+
+            <div id="extra-information">
+
+                <h3>
+                    Additional Support
+                </h3>
+
+                <p>
+                    Families can ask hospital staff about available
+                    language assistance, accessibility services,
+                    financial resources, and other family support
+                    programs.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Primary Children's Hospital Student Project
+        </p>
+
+        <p>
+            This website was created for educational purposes.
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/">
+            <img src="images/facebook-logo.png" alt="Facebook logo">
+            </a>
+
+            <a href="https://www.instagram.com/">
+            <img src="images/instagram-logo.png" alt="Instagram logo">
+            </a>
+
+            <a href="https://www.youtube.com/">
+            <img src="images/youtube-logo.png" alt="Youtube logo">
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,538 @@
+/*
+Author: Santhosh James, Aliyah Kosmaz
+File Name: styles.css
+Date: 
+*/
+
+
+/* =====================================
+   COLOR PALETTE
+   Primary:        #1F5FA8 (blue)
+   Secondary:      #163F70 (dark blue)
+   Accent:         #3DBFA6 (teal)
+   Call to Action: #FFC845 (yellow)
+
+   FONTS (Google Fonts)
+   Headings:          Poppins
+   Body text:         Open Sans
+   Navigation/Buttons: Nunito
+===================================== */
+
+
+/* =====================================
+   BASIC SETTINGS (MOBILE FIRST)
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 1em;
+    line-height: 1.6;
+    color: #2B2B2B;
+    background-color: #F7F9FC;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Poppins, Verdana, sans-serif;
+    line-height: 1.3;
+    color: #163F70;
+}
+
+a {
+    color: #1F5FA8;
+}
+
+
+/* =====================================
+   HEADER AND NAVIGATION (MOBILE FIRST)
+===================================== */
+
+header {
+    background-color: #1F5FA8;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 0.15em 0.5em #9BB3CC;
+}
+
+.header-container {
+    max-width: 70em;
+    margin: 0 auto;
+    padding: 0.75em 1em;
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.4em;
+    color: #FFFFFF;
+}
+
+.menu-button {
+    background-color: #1F5FA8;
+    border: 0.1em solid #FFFFFF;
+    border-radius: 0.3em;
+    color: #FFFFFF;
+    font-size: 1.4em;
+    padding: 0 0.5em;
+    cursor: pointer;
+}
+
+.menu-button:hover,
+.menu-button:focus {
+    background-color: #163F70;
+}
+
+/* Navigation is hidden until the hamburger button is clicked */
+nav {
+    display: none;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0.75em 0 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.6em 0.75em;
+    font-family: Nunito, Tahoma, sans-serif;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 0.3em;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #163F70;
+}
+
+nav a.active {
+    background-color: #FFC845;
+    color: #163F70;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   HERO (HOME PAGE)
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #1F5FA8, #3A8DDE);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 3.5em 1.25em;
+    border-bottom: 0.25em solid #3DBFA6;
+}
+
+.hero h2 {
+    color: #FFFFFF;
+    font-size: 1.9em;
+    margin-top: 0;
+}
+
+.hero p {
+    max-width: 38em;
+    margin: 0 auto 1.5em;
+    font-size: 1.1em;
+}
+
+
+/* =====================================
+   PAGE TITLE (OTHER PAGES)
+===================================== */
+
+.page-title {
+    background-color: #EAF3FC;
+    text-align: center;
+    padding: 2.5em 1.25em;
+    border-bottom: 0.25em solid #3DBFA6;
+}
+
+.page-title h2 {
+    margin: 0 0 0.3em;
+    font-size: 1.9em;
+}
+
+.page-title p {
+    margin: 0;
+    color: #666666;
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.content {
+    max-width: 60em;
+    margin: 0 auto;
+    padding: 2em 1.25em;
+}
+
+.content img {
+    width: 100%;
+    border-radius: 0.6em;
+    margin-bottom: 1.5em;
+}
+
+.basic-list li {
+    margin-bottom: 0.5em;
+}
+
+
+/* =====================================
+   BUTTONS (CALL TO ACTION)
+===================================== */
+
+.button {
+    display: inline-block;
+    background-color: #FFC845;
+    color: #163F70;
+    font-family: Nunito, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+    text-decoration: none;
+    padding: 0.75em 1.5em;
+    border: none;
+    border-radius: 2em;
+    cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #FFB000;
+}
+
+
+/* =====================================
+   CARDS (CSS GRID)
+===================================== */
+
+.cards,
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25em;
+    margin-top: 1em;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 1.25em 1.5em;
+    border-radius: 0.6em;
+    border-top: 0.3em solid #3DBFA6;
+    box-shadow: 0 0.2em 0.6em #D5DEE8;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+
+/* =====================================
+   SHOW / HIDE INFORMATION
+===================================== */
+
+#extra-information {
+    display: none;
+    margin-top: 1em;
+    background-color: #EAF3FC;
+    padding: 1em 1.5em;
+    border-left: 0.3em solid #3DBFA6;
+    border-radius: 0.3em;
+}
+
+
+/* =====================================
+   TABLE
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 0.2em 0.6em #D5DEE8;
+}
+
+caption {
+    font-family: Poppins, Verdana, sans-serif;
+    font-weight: bold;
+    color: #163F70;
+    padding: 0.5em;
+}
+
+/* Smaller cells on phones so the table fits the screen */
+th,
+td {
+    padding: 0.5em;
+    font-size: 0.9em;
+    text-align: left;
+    border-bottom: 0.06em solid #DDDDDD;
+}
+
+th {
+    background-color: #1F5FA8;
+    color: #FFFFFF;
+}
+
+tr:hover td {
+    background-color: #EAF3FC;
+}
+
+
+/* =====================================
+   VIDEO
+===================================== */
+
+video {
+    width: 100%;
+    border-radius: 0.6em;
+    background-color: #000000;
+    margin-bottom: 1.5em;
+}
+
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+form {
+    background-color: #FFFFFF;
+    padding: 1.5em;
+    border-radius: 0.6em;
+    box-shadow: 0 0.2em 0.6em #D5DEE8;
+}
+
+fieldset {
+    border: 0.06em solid #DDDDDD;
+    border-radius: 0.4em;
+    margin: 0 0 1.25em;
+    padding: 1em 1.25em;
+}
+
+legend {
+    font-family: Poppins, Verdana, sans-serif;
+    font-weight: bold;
+    color: #163F70;
+    padding: 0 0.4em;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 0.75em 0 0.3em;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.6em;
+    font-size: 1em;
+    font-family: "Open Sans", Arial, sans-serif;
+    border: 0.06em solid #BBBBBB;
+    border-radius: 0.3em;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1F5FA8;
+    background-color: #EAF3FC;
+}
+
+.checkbox {
+    margin: 1em 0;
+}
+
+.checkbox input {
+    width: auto;
+    display: inline-block;
+}
+
+.checkbox label {
+    display: inline-block;
+    margin: 0 0 0 0.5em;
+    font-weight: normal;
+}
+
+form .button {
+    width: auto;
+    margin-top: 1em;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background-color: #163F70;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2em 1em;
+    margin-top: 2em;
+    border-top: 0.25em solid #3DBFA6;
+}
+
+footer p {
+    margin: 0.3em 0;
+}
+
+.social-links {
+    margin-top: 1em;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 0.5em;
+}
+
+.social-links img {
+    width: 2.25em;
+    height: 2.25em;
+}
+
+.social-links a:hover img {
+    opacity: 0.8;
+}
+
+
+/* =====================================
+   TABLET VIEW
+   768px
+   (hamburger menu is still used here)
+===================================== */
+
+@media screen and (min-width: 48em) {
+
+    .hero h2,
+    .page-title h2 {
+        font-size: 2.4em;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    th,
+    td {
+        padding: 0.75em 1em;
+        font-size: 1em;
+    }
+
+}
+
+
+/* =====================================
+   DESKTOP VIEW
+   1024px
+   (full navigation bar, no hamburger)
+===================================== */
+
+@media screen and (min-width: 64em) {
+
+    .menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    nav li {
+        display: inline-block;
+    }
+
+    .logo {
+        padding-top: 0.2em;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .hero {
+        padding: 5em 2em;
+    }
+
+}
+
+
+/* =====================================
+   LARGE DESKTOP VIEW
+   1280px
+===================================== */
+
+@media screen and (min-width: 80em) {
+
+    body {
+        font-size: 1.1em;
+    }
+
+    .content {
+        max-width: 75em;
+    }
+
+}
+
+
+/* =====================================
+   PRINT VIEW
+===================================== */
+
+@media print {
+
+    header,
+    footer,
+    .menu-button,
+    video,
+    .button {
+        display: none;
+    }
+
+    body {
+        background-color: #FFFFFF;
+        color: #000000;
+        font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .content {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .card {
+        border: 0.1em solid #000000;
+        box-shadow: none;
+    }
+
+    th {
+        background-color: #FFFFFF;
+        color: #000000;
+    }
+
+}

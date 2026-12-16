@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A student website about children's healthcare, family resources, and community support.">
+
+    <title>Primary Children's Hospital | Services</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon.png">
+
+    <!-- Google Fonts: Poppins, Open Sans, Nunito -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/styles.css">
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="header-container">
+
+            <h1 class="logo">
+                Primary Children's
+            </h1>
+
+            <!-- Hamburger Menu Button (mobile and tablet) -->
+            <button class="menu-button" onclick="toggleMenu()">
+                &#9776;
+            </button>
+
+
+            <nav id="navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="services.html"
+                           class="active">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="resources.html">
+                            Family Resources
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="stories.html">
+                            Stories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <section class="page-title">
+
+            <h2>
+                Children's Services
+            </h2>
+
+            <p>
+                Learn about different types of pediatric care.
+            </p>
+
+        </section>
+
+
+        <section class="content">
+
+            <img
+                src="images/services.png"
+                alt="Children's healthcare facility">
+
+            <h2>
+                Medical Services
+            </h2>
+
+
+            <!--
+                CSS GRID REQUIREMENT
+            -->
+
+            <div class="service-grid">
+
+
+                <article class="card">
+
+                    <h3>
+                        Emergency Care
+                    </h3>
+
+                    <p>
+                        Emergency services provide care for
+                        children who need immediate medical help.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Heart Care
+                    </h3>
+
+                    <p>
+                        Pediatric heart specialists provide
+                        care for children with heart conditions.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Cancer Care
+                    </h3>
+
+                    <p>
+                        Pediatric cancer services support children
+                        and families during treatment.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Surgery
+                    </h3>
+
+                    <p>
+                        Pediatric surgeons provide procedures
+                        designed around children's medical needs.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Behavioral Health
+                    </h3>
+
+                    <p>
+                        Behavioral services can support children's
+                        mental and emotional health.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        Rehabilitation
+                    </h3>
+
+                    <p>
+                        Rehabilitation services help children
+                        improve movement and daily activities.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             TABLE REQUIREMENT
+        ================================== -->
+
+        <section class="content">
+
+            <h2>
+                Department Information
+            </h2>
+
+            <table>
+
+                <caption>
+                    Hospital Departments
+                </caption>
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Department
+                        </th>
+
+                        <th>
+                            Type of Care
+                        </th>
+
+                        <th>
+                            Appointment
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>
+                            Emergency
+                        </td>
+
+                        <td>
+                            Urgent Care
+                        </td>
+
+                        <td>
+                            Walk-in
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            Heart Center
+                        </td>
+
+                        <td>
+                            Heart Care
+                        </td>
+
+                        <td>
+                            Appointment
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            Cancer Center
+                        </td>
+
+                        <td>
+                            Cancer Care
+                        </td>
+
+                        <td>
+                            Appointment
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            Rehabilitation
+                        </td>
+
+                        <td>
+                            Physical Therapy
+                        </td>
+
+                        <td>
+                            Appointment
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Primary Children's Hospital Student Project
+        </p>
+
+        <p>
+            This website was created for educational purposes.
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/">
+            <img src="images/facebook-logo.png" alt="Facebook logo">
+            </a>
+
+            <a href="https://www.instagram.com/">
+            <img src="images/instagram-logo.png" alt="Instagram logo">
+            </a>
+
+            <a href="https://www.youtube.com/">
+            <img src="images/youtube-logo.png" alt="Youtube logo">
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+
